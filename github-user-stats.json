@@ -9,45 +9,45 @@
   "twitterUsername": null,
   "websiteUrl": "x4b1d.ovh",
   "createdAt": "2015-12-30T14:06:52Z",
-  "repoViews": 11030,
-  "linesOfCodeChanged": 108088,
-  "linesAdded": 86310,
-  "linesDeleted": 21778,
-  "commitCount": 985,
-  "totalCommits": 1897,
+  "repoViews": 10667,
+  "linesOfCodeChanged": 372867,
+  "linesAdded": 290076,
+  "linesDeleted": 82791,
+  "commitCount": 1258,
+  "totalCommits": 1901,
   "totalPullRequests": 65,
   "totalPullRequestReviews": 4,
-  "codeByteTotal": 128355277,
+  "codeByteTotal": 128227526,
   "topLanguages": [
     {
       "languageName": "Rust",
       "color": "#dea584",
-      "value": 92636847,
-      "percentage": 72.17
+      "value": 92509482,
+      "percentage": 72.14
     },
     {
       "languageName": "C++",
       "color": "#f34b7d",
-      "value": 13738299,
-      "percentage": 10.7
+      "value": 13737943,
+      "percentage": 10.71
     },
     {
       "languageName": "TypeScript",
       "color": "#3178c6",
-      "value": 13128902,
-      "percentage": 10.23
+      "value": 13128879,
+      "percentage": 10.24
     },
     {
       "languageName": "C#",
       "color": "#7355dd",
       "value": 3547380,
-      "percentage": 2.76
+      "percentage": 2.77
     },
     {
       "languageName": "Python",
       "color": "#3572A5",
       "value": 2495344,
-      "percentage": 1.94
+      "percentage": 1.95
     },
     {
       "languageName": "JavaScript",
@@ -58,7 +58,7 @@
     {
       "languageName": "C",
       "color": "#555555",
-      "value": 683083,
+      "value": 683076,
       "percentage": 0.53
     },
     {
@@ -190,14 +190,14 @@
   "repositoriesContributedTo": 6,
   "discussionsStarted": 6,
   "discussionsAnswered": 0,
-  "totalContributions": 2054,
+  "totalContributions": 2058,
   "contributionStats": {
-    "longestStreak": 364,
-    "currentStreak": 364,
+    "longestStreak": 365,
+    "currentStreak": 365,
     "mostActiveDay": "Saturday",
-    "averagePerDay": 0.51,
-    "averagePerWeek": 3.6,
-    "averagePerMonth": 15.42,
+    "averagePerDay": 0.52,
+    "averagePerWeek": 3.61,
+    "averagePerMonth": 15.45,
     "monthlyBreakdown": [
       {
         "month": "2015-12",
@@ -725,7 +725,7 @@
       },
       {
         "month": "2026-11",
-        "contributions": 138
+        "contributions": 142
       }
     ],
     "yearlyBreakdown": [
@@ -775,7 +775,7 @@
       },
       {
         "year": "2026",
-        "contributions": 1270
+        "contributions": 1274
       }
     ],
     "peakDay": {
@@ -793,7 +793,7 @@
     "activeRepos": 27,
     "reposWithStars": 14,
     "reposCreatedThisYear": 17,
-    "averageStarsPerRepo": 1940.09
+    "averageStarsPerRepo": 1941.66
   },
   "computedStats": {
     "totalRepos": 53,
@@ -805,7 +805,7 @@
     "activeRepos": 27,
     "reposWithStars": 14,
     "reposCreatedThisYear": 17,
-    "averageStarsPerRepo": 1940.09,
+    "averageStarsPerRepo": 1941.66,
     "languageCount": 27,
     "primaryLanguage": "Rust",
     "primaryLanguageThisYear": "Rust",
@@ -813,20 +813,20 @@
       {
         "languageName": "Rust",
         "color": "#dea584",
-        "value": 92636847,
-        "percentage": 72.89
+        "value": 92509482,
+        "percentage": 72.86
       },
       {
         "languageName": "C++",
         "color": "#f34b7d",
-        "value": 13738299,
-        "percentage": 10.81
+        "value": 13737943,
+        "percentage": 10.82
       },
       {
         "languageName": "TypeScript",
         "color": "#3178c6",
-        "value": 13010288,
-        "percentage": 10.24
+        "value": 13010265,
+        "percentage": 10.25
       },
       {
         "languageName": "C#",
@@ -849,7 +849,7 @@
       {
         "languageName": "C",
         "color": "#555555",
-        "value": 683083,
+        "value": 683076,
         "percentage": 0.54
       },
       {
@@ -1055,23 +1055,23 @@
       "webui",
       "youtube-downloader"
     ],
-    "contributionsThisYear": 1270,
+    "contributionsThisYear": 1274,
     "contributionsLastYear": 526,
-    "yearOverYearGrowth": 141.44,
+    "yearOverYearGrowth": 142.21,
     "mostProductiveMonth": {
       "month": "2025-12",
       "contributions": 222
     }
   },
   "contributionsCollection": {
-    "totalCommitContributions": 1897,
+    "totalCommitContributions": 1901,
     "restrictedContributionsCount": 23,
     "totalIssueContributions": 13,
     "totalRepositoryContributions": 42,
     "totalPullRequestContributions": 65,
     "totalPullRequestReviewContributions": 4,
     "contributionCalendar": {
-      "totalContributions": 2054,
+      "totalContributions": 2058,
       "weeks": [
         {
           "contributionDays": [
@@ -19364,8 +19364,16 @@
               "date": "2026-11-27"
             },
             {
-              "contributionCount": 2,
+              "contributionCount": 4,
               "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 2,
+              "date": "2026-11-29"
             }
           ]
         }
@@ -19580,9 +19588,9 @@
   ],
   "closedIssues": 11,
   "openIssues": 2,
-  "fetchedAt": 1795874927896,
+  "fetchedAt": 1795961504732,
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T14:08:47.896Z",
+  "generatedAt": "2026-11-29T14:11:44.732Z",
   "profile": {
     "name": "0x4B1D",
     "login": "moddroid94",
@@ -19598,15 +19606,15 @@
     "following": 10
   },
   "profileContributions": {
-    "totalContributions": 2054,
-    "totalCommitContributions": 1897,
+    "totalContributions": 2058,
+    "totalCommitContributions": 1901,
     "restrictedContributionsCount": 23,
     "totalIssueContributions": 13,
     "totalRepositoryContributions": 42,
     "totalPullRequestContributions": 65,
     "totalPullRequestReviewContributions": 4,
     "contributionCalendar": {
-      "totalContributions": 2054,
+      "totalContributions": 2058,
       "weeks": [
         {
           "contributionDays": [
@@ -37899,20 +37907,28 @@
               "date": "2026-11-27"
             },
             {
-              "contributionCount": 2,
+              "contributionCount": 4,
               "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 2,
+              "date": "2026-11-29"
             }
           ]
         }
       ]
     },
     "stats": {
-      "longestStreak": 364,
-      "currentStreak": 364,
+      "longestStreak": 365,
+      "currentStreak": 365,
       "mostActiveDay": "Saturday",
-      "averagePerDay": 0.51,
-      "averagePerWeek": 3.6,
-      "averagePerMonth": 15.42,
+      "averagePerDay": 0.52,
+      "averagePerWeek": 3.61,
+      "averagePerMonth": 15.45,
       "monthlyBreakdown": [
         {
           "month": "2015-12",
@@ -38440,7 +38456,7 @@
         },
         {
           "month": "2026-11",
-          "contributions": 138
+          "contributions": 142
         }
       ],
       "yearlyBreakdown": [
@@ -38490,7 +38506,7 @@
         },
         {
           "year": "2026",
-          "contributions": 1270
+          "contributions": 1274
         }
       ],
       "peakDay": {
@@ -38732,7 +38748,7 @@
         "nameWithOwner": "moddroid94/moddroid94",
         "owner": "moddroid94",
         "counts": {
-          "commits": 983,
+          "commits": 987,
           "issues": 0,
           "pullRequests": 0,
           "pullRequestReviews": 0,
@@ -38988,7 +39004,7 @@
       "visibility": "PUBLIC",
       "viewerPermission": "READ",
       "createdAt": "2025-04-27T11:40:00Z",
-      "updatedAt": "2026-11-28T14:00:12Z",
+      "updatedAt": "2026-11-28T23:35:27Z",
       "pushedAt": "2026-10-23T02:26:02Z",
       "defaultBranchOid": "7aa53b8427994da27d0bc44e35553f47fec83a33",
       "stars": 3677,
@@ -39069,7 +39085,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOUP3UPQ",
@@ -39143,7 +39159,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOJMlpJA",
@@ -39205,7 +39221,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874901785
+      "metadataFetchedAt": 1795961467929
     },
     {
       "id": "R_kgDOOJaiIw",
@@ -39267,7 +39283,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874905713
+      "metadataFetchedAt": 1795961472240
     },
     {
       "id": "R_kgDOPVpdjQ",
@@ -39335,7 +39351,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874905713
+      "metadataFetchedAt": 1795961472240
     },
     {
       "id": "R_kgDOPiPbyw",
@@ -39385,7 +39401,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874905713
+      "metadataFetchedAt": 1795961472240
     },
     {
       "id": "R_kgDORgVEYw",
@@ -39454,7 +39470,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOQHxO0A",
@@ -39507,7 +39523,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOPYaskg",
@@ -39575,7 +39591,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874905713
+      "metadataFetchedAt": 1795961472240
     },
     {
       "id": "R_kgDOJlXjVw",
@@ -39625,7 +39641,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874901785
+      "metadataFetchedAt": 1795961467929
     },
     {
       "id": "R_kgDOJes6YQ",
@@ -39669,7 +39685,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874901785
+      "metadataFetchedAt": 1795961467929
     },
     {
       "id": "R_kgDORDhtXA",
@@ -39713,7 +39729,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOQke3LA",
@@ -39769,7 +39785,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874905713
+      "metadataFetchedAt": 1795961472240
     },
     {
       "id": "R_kgDOVW0unw",
@@ -39825,7 +39841,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOVeEO6g",
@@ -39880,7 +39896,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDORB9bzw",
@@ -39930,7 +39946,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOLhrpMA",
@@ -40004,7 +40020,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874902733
+      "metadataFetchedAt": 1795961469181
     },
     {
       "id": "R_kgDOJk-PUw",
@@ -40066,7 +40082,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874901785
+      "metadataFetchedAt": 1795961467929
     },
     {
       "id": "R_kgDOPachcQ",
@@ -40135,7 +40151,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874905713
+      "metadataFetchedAt": 1795961472240
     },
     {
       "id": "R_kgDOPfzquw",
@@ -40152,8 +40168,8 @@
       "viewerPermission": "ADMIN",
       "createdAt": "2025-08-18T09:32:41Z",
       "updatedAt": "2026-11-12T13:44:10Z",
-      "pushedAt": "2026-11-28T11:13:20Z",
-      "defaultBranchOid": "3b7c0d903475abaa7b4f76818f95a1b8907d1908",
+      "pushedAt": "2026-11-29T11:17:11Z",
+      "defaultBranchOid": "3129a43798349aceb7f6045325d889650234497a",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": null,
@@ -40166,13 +40182,13 @@
         "owned"
       ],
       "contributionCounts": {
-        "commits": 983,
+        "commits": 987,
         "issues": 0,
         "pullRequests": 0,
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOQlm3EQ",
@@ -40228,7 +40244,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874905713
+      "metadataFetchedAt": 1795961472240
     },
     {
       "id": "R_kgDOP-GcDw",
@@ -40308,7 +40324,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874905713
+      "metadataFetchedAt": 1795961472240
     },
     {
       "id": "R_kgDOLk5-xw",
@@ -40392,7 +40408,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874902733
+      "metadataFetchedAt": 1795961469181
     },
     {
       "id": "R_kgDOTlBcrw",
@@ -40429,7 +40445,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOL3Vfww",
@@ -40479,7 +40495,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874902733
+      "metadataFetchedAt": 1795961469181
     },
     {
       "id": "R_kgDOVW_bOw",
@@ -40548,7 +40564,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOVXSIpQ",
@@ -40604,7 +40620,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOJtaNrw",
@@ -40648,7 +40664,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874901785
+      "metadataFetchedAt": 1795961467929
     },
     {
       "id": "R_kgDOOFAt4Q",
@@ -40702,7 +40718,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874905713
+      "metadataFetchedAt": 1795961472240
     },
     {
       "id": "R_kgDOQbAm9g",
@@ -40787,7 +40803,7 @@
         "pullRequestReviews": 1,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDORHkEug",
@@ -40851,7 +40867,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOPZjWwQ",
@@ -40907,7 +40923,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1795874905713
+      "metadataFetchedAt": 1795961472240
     },
     {
       "id": "R_kgDOTA-NSw",
@@ -40945,7 +40961,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDONgwYSg",
@@ -41002,7 +41018,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDOMoOirA",
@@ -41018,10 +41034,10 @@
       "visibility": "PUBLIC",
       "viewerPermission": "ADMIN",
       "createdAt": "2024-08-26T00:21:34Z",
-      "updatedAt": "2026-11-28T13:49:22Z",
+      "updatedAt": "2026-11-28T23:35:31Z",
       "pushedAt": "2026-11-28T12:30:48Z",
       "defaultBranchOid": "7f7e04d883dc2d12499e6a0f9a80a09116cf69f7",
-      "stars": 1866,
+      "stars": 1869,
       "forks": 122,
       "primaryLanguage": "Python",
       "topics": [
@@ -41092,7 +41108,7 @@
         "pullRequestReviews": 2,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1795874907760
+      "metadataFetchedAt": 1795961474363
     },
     {
       "id": "R_kgDONt_DTA",
@@ -41146,7 +41162,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1795874912998
+      "metadataFetchedAt": 1795961479120
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkzNTc3Mjg5Njk=",
@@ -41162,11 +41178,11 @@
       "visibility": "PUBLIC",
       "viewerPermission": "READ",
       "createdAt": "2021-04-14T00:48:17Z",
-      "updatedAt": "2026-11-28T14:06:50Z",
-      "pushedAt": "2026-11-28T14:05:06Z",
-      "defaultBranchOid": "e3bbc3fc386568632efa0bc2f62b271716f714ee",
-      "stars": 96993,
-      "forks": 5231,
+      "updatedAt": "2026-11-29T14:06:28Z",
+      "pushedAt": "2026-11-29T13:07:50Z",
+      "defaultBranchOid": "618c2546e60bb59832ece3a522da4a3eda7c06bf",
+      "stars": 97073,
+      "forks": 5230,
       "primaryLanguage": "Rust",
       "topics": [
         "bun",
@@ -41186,20 +41202,20 @@
         {
           "languageName": "Rust",
           "color": "#dea584",
-          "value": 92636847,
-          "percentage": 77.91
+          "value": 92509482,
+          "percentage": 77.89
         },
         {
           "languageName": "C++",
           "color": "#f34b7d",
-          "value": 13738299,
-          "percentage": 11.55
+          "value": 13737943,
+          "percentage": 11.57
         },
         {
           "languageName": "TypeScript",
           "color": "#3178c6",
-          "value": 10685461,
-          "percentage": 8.99
+          "value": 10685438,
+          "percentage": 9
         },
         {
           "languageName": "JavaScript",
@@ -41210,8 +41226,8 @@
         {
           "languageName": "C",
           "color": "#555555",
-          "value": 683083,
-          "percentage": 0.57
+          "value": 683076,
+          "percentage": 0.58
         },
         {
           "languageName": "Shell",
@@ -41292,7 +41308,7 @@
           "percentage": 0
         }
       ],
-      "codeByteTotal": 118900510,
+      "codeByteTotal": 118772759,
       "sources": [
         "profile-contribution",
         "cache"
@@ -41304,7 +41320,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1795874905713
+      "metadataFetchedAt": 1795961472240
     },
     {
       "id": "R_kgDOIrJ7eA",
@@ -41359,43 +41375,43 @@
         "pullRequestReviews": 1,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1795874905713
+      "metadataFetchedAt": 1795961472240
     }
   ],
   "repoMetrics": {
     "starCount": 132,
     "forkCount": 16,
-    "codeByteTotal": 128355277,
+    "codeByteTotal": 128227526,
     "topLanguages": [
       {
         "languageName": "Rust",
         "color": "#dea584",
-        "value": 92636847,
-        "percentage": 72.17
+        "value": 92509482,
+        "percentage": 72.14
       },
       {
         "languageName": "C++",
         "color": "#f34b7d",
-        "value": 13738299,
-        "percentage": 10.7
+        "value": 13737943,
+        "percentage": 10.71
       },
       {
         "languageName": "TypeScript",
         "color": "#3178c6",
-        "value": 13128902,
-        "percentage": 10.23
+        "value": 13128879,
+        "percentage": 10.24
       },
       {
         "languageName": "C#",
         "color": "#7355dd",
         "value": 3547380,
-        "percentage": 2.76
+        "percentage": 2.77
       },
       {
         "languageName": "Python",
         "color": "#3572A5",
         "value": 2495344,
-        "percentage": 1.94
+        "percentage": 1.95
       },
       {
         "languageName": "JavaScript",
@@ -41406,7 +41422,7 @@
       {
         "languageName": "C",
         "color": "#555555",
-        "value": 683083,
+        "value": 683076,
         "percentage": 0.53
       },
       {
@@ -41613,17 +41629,17 @@
       }
     ],
     "contributorStats": {
-      "totalCommits": 985,
-      "linesAdded": 86310,
-      "linesDeleted": 21778,
-      "linesOfCodeChanged": 108088,
-      "reposCompleted": 7,
+      "totalCommits": 1258,
+      "linesAdded": 290076,
+      "linesDeleted": 82791,
+      "linesOfCodeChanged": 372867,
+      "reposCompleted": 25,
       "reposPending": 0,
-      "reposFailed": 31
+      "reposFailed": 13
     },
     "traffic": {
-      "repoViews": 11030,
-      "repoViewUniques": 2996,
+      "repoViews": 10667,
+      "repoViewUniques": 2913,
       "reposCompleted": 35,
       "reposPending": 0,
       "reposFailed": 0
@@ -41638,7 +41654,7 @@
       "activeRepos": 27,
       "reposWithStars": 14,
       "reposCreatedThisYear": 17,
-      "averageStarsPerRepo": 1940.09
+      "averageStarsPerRepo": 1941.66
     },
     "computedStats": {
       "totalRepos": 53,
@@ -41650,7 +41666,7 @@
       "activeRepos": 27,
       "reposWithStars": 14,
       "reposCreatedThisYear": 17,
-      "averageStarsPerRepo": 1940.09,
+      "averageStarsPerRepo": 1941.66,
       "languageCount": 27,
       "primaryLanguage": "Rust",
       "primaryLanguageThisYear": "Rust",
@@ -41658,20 +41674,20 @@
         {
           "languageName": "Rust",
           "color": "#dea584",
-          "value": 92636847,
-          "percentage": 72.89
+          "value": 92509482,
+          "percentage": 72.86
         },
         {
           "languageName": "C++",
           "color": "#f34b7d",
-          "value": 13738299,
-          "percentage": 10.81
+          "value": 13737943,
+          "percentage": 10.82
         },
         {
           "languageName": "TypeScript",
           "color": "#3178c6",
-          "value": 13010288,
-          "percentage": 10.24
+          "value": 13010265,
+          "percentage": 10.25
         },
         {
           "languageName": "C#",
@@ -41694,7 +41710,7 @@
         {
           "languageName": "C",
           "color": "#555555",
-          "value": 683083,
+          "value": 683076,
           "percentage": 0.54
         },
         {
@@ -41900,9 +41916,9 @@
         "webui",
         "youtube-downloader"
       ],
-      "contributionsThisYear": 1270,
+      "contributionsThisYear": 1274,
       "contributionsLastYear": 526,
-      "yearOverYearGrowth": 141.44,
+      "yearOverYearGrowth": 142.21,
       "mostProductiveMonth": {
         "month": "2025-12",
         "contributions": 222
@@ -41913,45 +41929,45 @@
     "readmeSummary": {
       "name": "0x4B1D",
       "username": "moddroid94",
-      "totalContributions": 2054,
-      "currentStreak": 364,
-      "longestStreak": 364,
+      "totalContributions": 2058,
+      "currentStreak": 365,
+      "longestStreak": 365,
       "topLanguages": [
         {
           "languageName": "Rust",
           "color": "#dea584",
-          "value": 92636847,
-          "percentage": 72.17
+          "value": 92509482,
+          "percentage": 72.14
         },
         {
           "languageName": "C++",
           "color": "#f34b7d",
-          "value": 13738299,
-          "percentage": 10.7
+          "value": 13737943,
+          "percentage": 10.71
         },
         {
           "languageName": "TypeScript",
           "color": "#3178c6",
-          "value": 13128902,
-          "percentage": 10.23
+          "value": 13128879,
+          "percentage": 10.24
         },
         {
           "languageName": "C#",
           "color": "#7355dd",
           "value": 3547380,
-          "percentage": 2.76
+          "percentage": 2.77
         },
         {
           "languageName": "Python",
           "color": "#3572A5",
           "value": 2495344,
-          "percentage": 1.94
+          "percentage": 1.95
         }
       ],
       "starsReceived": 132,
       "forksReceived": 16,
       "activeRepos": 27,
-      "refreshedAt": "2026-11-28T14:08:47.896Z",
+      "refreshedAt": "2026-11-29T14:11:44.732Z",
       "complete": false
     },
     "cards": [
@@ -41963,7 +41979,7 @@
       {
         "id": "current-streak",
         "label": "Current streak",
-        "value": "364 days"
+        "value": "365 days"
       },
       {
         "id": "languages",
@@ -41974,7 +41990,7 @@
       {
         "id": "code-volume",
         "label": "Code volume",
-        "value": "122.4 MB"
+        "value": "122.3 MB"
       },
       {
         "id": "stars",
@@ -42029,7 +42045,7 @@
       },
       {
         "period": "2026",
-        "contributions": 1270
+        "contributions": 1274
       }
     ],
     "highlights": [
@@ -42049,7 +42065,7 @@
         "id": "top-language",
         "label": "Top language",
         "value": "Rust",
-        "detail": "72.17%"
+        "detail": "72.14%"
       }
     ],
     "remotion": {
@@ -42064,7 +42080,7 @@
           "id": "contributions",
           "title": "Contribution history",
           "metric": "2.1K",
-          "supportingText": "364 day longest streak"
+          "supportingText": "365 day longest streak"
         },
         {
           "id": "repositories",
@@ -42089,9 +42105,9 @@
     "redactedOptionalMetrics": 0
   },
   "collectionStatus": {
-    "startedAt": 1795874884218,
-    "finishedAt": 1795874927896,
-    "durationMs": 43678,
+    "startedAt": 1795961450298,
+    "finishedAt": 1795961504732,
+    "durationMs": 54434,
     "coreComplete": true,
     "complete": false,
     "cache": {
@@ -42104,23 +42120,23 @@
     },
     "backfill": {
       "enabled": true,
-      "completedThisRun": 42,
+      "completedThisRun": 60,
       "pending": 0,
-      "failedThisRun": 31,
+      "failedThisRun": 13,
       "skippedThisRun": 0
     },
     "rateLimit": {
       "graphql": {
         "limit": 5000,
-        "remaining": 4990,
-        "used": 10,
-        "resetAt": "2026-11-28T15:08:04Z"
+        "remaining": 4968,
+        "used": 32,
+        "resetAt": "2026-11-29T15:10:51Z"
       },
       "rest": {
         "limit": 5000,
-        "remaining": 4964,
-        "used": 36,
-        "resetAt": "2026-11-28T15:08:42.000Z"
+        "remaining": 4945,
+        "used": 55,
+        "resetAt": "2026-11-29T15:11:27.000Z"
       }
     },
     "warnings": [
@@ -42140,45 +42156,45 @@
     "twitterUsername": null,
     "websiteUrl": "x4b1d.ovh",
     "createdAt": "2015-12-30T14:06:52Z",
-    "repoViews": 11030,
-    "linesOfCodeChanged": 108088,
-    "linesAdded": 86310,
-    "linesDeleted": 21778,
-    "commitCount": 985,
-    "totalCommits": 1897,
+    "repoViews": 10667,
+    "linesOfCodeChanged": 372867,
+    "linesAdded": 290076,
+    "linesDeleted": 82791,
+    "commitCount": 1258,
+    "totalCommits": 1901,
     "totalPullRequests": 65,
     "totalPullRequestReviews": 4,
-    "codeByteTotal": 128355277,
+    "codeByteTotal": 128227526,
     "topLanguages": [
       {
         "languageName": "Rust",
         "color": "#dea584",
-        "value": 92636847,
-        "percentage": 72.17
+        "value": 92509482,
+        "percentage": 72.14
       },
       {
         "languageName": "C++",
         "color": "#f34b7d",
-        "value": 13738299,
-        "percentage": 10.7
+        "value": 13737943,
+        "percentage": 10.71
       },
       {
         "languageName": "TypeScript",
         "color": "#3178c6",
-        "value": 13128902,
-        "percentage": 10.23
+        "value": 13128879,
+        "percentage": 10.24
       },
       {
         "languageName": "C#",
         "color": "#7355dd",
         "value": 3547380,
-        "percentage": 2.76
+        "percentage": 2.77
       },
       {
         "languageName": "Python",
         "color": "#3572A5",
         "value": 2495344,
-        "percentage": 1.94
+        "percentage": 1.95
       },
       {
         "languageName": "JavaScript",
@@ -42189,7 +42205,7 @@
       {
         "languageName": "C",
         "color": "#555555",
-        "value": 683083,
+        "value": 683076,
         "percentage": 0.53
       },
       {
@@ -42321,14 +42337,14 @@
     "repositoriesContributedTo": 6,
     "discussionsStarted": 6,
     "discussionsAnswered": 0,
-    "totalContributions": 2054,
+    "totalContributions": 2058,
     "contributionStats": {
-      "longestStreak": 364,
-      "currentStreak": 364,
+      "longestStreak": 365,
+      "currentStreak": 365,
       "mostActiveDay": "Saturday",
-      "averagePerDay": 0.51,
-      "averagePerWeek": 3.6,
-      "averagePerMonth": 15.42,
+      "averagePerDay": 0.52,
+      "averagePerWeek": 3.61,
+      "averagePerMonth": 15.45,
       "monthlyBreakdown": [
         {
           "month": "2015-12",
@@ -42856,7 +42872,7 @@
         },
         {
           "month": "2026-11",
-          "contributions": 138
+          "contributions": 142
         }
       ],
       "yearlyBreakdown": [
@@ -42906,7 +42922,7 @@
         },
         {
           "year": "2026",
-          "contributions": 1270
+          "contributions": 1274
         }
       ],
       "peakDay": {
@@ -42924,7 +42940,7 @@
       "activeRepos": 27,
       "reposWithStars": 14,
       "reposCreatedThisYear": 17,
-      "averageStarsPerRepo": 1940.09
+      "averageStarsPerRepo": 1941.66
     },
     "computedStats": {
       "totalRepos": 53,
@@ -42936,7 +42952,7 @@
       "activeRepos": 27,
       "reposWithStars": 14,
       "reposCreatedThisYear": 17,
-      "averageStarsPerRepo": 1940.09,
+      "averageStarsPerRepo": 1941.66,
       "languageCount": 27,
       "primaryLanguage": "Rust",
       "primaryLanguageThisYear": "Rust",
@@ -42944,20 +42960,20 @@
         {
           "languageName": "Rust",
           "color": "#dea584",
-          "value": 92636847,
-          "percentage": 72.89
+          "value": 92509482,
+          "percentage": 72.86
         },
         {
           "languageName": "C++",
           "color": "#f34b7d",
-          "value": 13738299,
-          "percentage": 10.81
+          "value": 13737943,
+          "percentage": 10.82
         },
         {
           "languageName": "TypeScript",
           "color": "#3178c6",
-          "value": 13010288,
-          "percentage": 10.24
+          "value": 13010265,
+          "percentage": 10.25
         },
         {
           "languageName": "C#",
@@ -42980,7 +42996,7 @@
         {
           "languageName": "C",
           "color": "#555555",
-          "value": 683083,
+          "value": 683076,
           "percentage": 0.54
         },
         {
@@ -43186,23 +43202,23 @@
         "webui",
         "youtube-downloader"
       ],
-      "contributionsThisYear": 1270,
+      "contributionsThisYear": 1274,
       "contributionsLastYear": 526,
-      "yearOverYearGrowth": 141.44,
+      "yearOverYearGrowth": 142.21,
       "mostProductiveMonth": {
         "month": "2025-12",
         "contributions": 222
       }
     },
     "contributionsCollection": {
-      "totalCommitContributions": 1897,
+      "totalCommitContributions": 1901,
       "restrictedContributionsCount": 23,
       "totalIssueContributions": 13,
       "totalRepositoryContributions": 42,
       "totalPullRequestContributions": 65,
       "totalPullRequestReviewContributions": 4,
       "contributionCalendar": {
-        "totalContributions": 2054,
+        "totalContributions": 2058,
         "weeks": [
           {
             "contributionDays": [
@@ -61495,8 +61511,16 @@
                 "date": "2026-11-27"
               },
               {
-                "contributionCount": 2,
+                "contributionCount": 4,
                 "date": "2026-11-28"
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 2,
+                "date": "2026-11-29"
               }
             ]
           }
@@ -61711,6 +61735,6 @@
     ],
     "closedIssues": 11,
     "openIssues": 2,
-    "fetchedAt": 1795874927896
+    "fetchedAt": 1795961504732
   }
 }
